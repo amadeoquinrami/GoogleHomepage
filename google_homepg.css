@@ -1,0 +1,261 @@
+ * { 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} 
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+            
+.TheMainLogo {
+  width: 272px;
+  height: auto;
+  margin-bottom: 20px;
+
+  flex: 1;
+  display:flex;
+  margin-top: 12%;
+  flex-direction: column;
+}
+.img .theMainLogo{
+  object-fit: contain;
+  height: 100px;
+}
+.mainheader {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  padding-bottom: 0px;
+  margin-right: 20px;
+  align-items: center;
+  min-width: 13vw;
+}
+.leftNav a {
+  margin-right: 20px;
+  color: rgba(0, 0, 0, 0.87);
+  padding: 15px;
+  text-decoration: inherit;
+}
+.leftNav ul {
+  list-style: none;
+  padding:0%;
+  margin: 0%;
+  overflow: hidden;
+  }
+.leftNav li {
+  float: left;
+}
+.leftNav a:hover {
+  text-decoration: underline;
+}
+
+.rightNav ul {
+  list-style: none;
+  padding:0%;
+  margin: 0%;
+  overflow: hidden;
+  align-items: right; 
+}
+.rightNav li {
+  float: right;
+}
+.rightNav a {
+  margin-right: 20px;
+  color: rgba(0, 0, 0, 0.87);
+  padding: 15px;
+  text-decoration: inherit;
+  padding: 15px;
+}
+.aLogo {
+  border: 10;
+  /* below controls the edges and this radius makes it a cirle */
+  border-radius: 50%;
+  width: auto;
+  height: 30px;
+  padding:0%;
+  margin: 0%;
+  object-fit: contain;
+}
+.aLogo {
+  margin-right: 10px;
+}
+
+.sLabLogo {
+  border: 10;
+  border-radius: 50%;
+  width: auto;
+  height: 30px;
+  padding:0%;
+  margin: 0%;
+  object-fit: contain;
+  
+}
+.sLabLogo:hover {
+  box-shadow: #88a2d2;
+}
+.gLogo {
+  border: 0;
+  /* below controls the edges and this radius makes it a cirle */
+  border-radius: 40%;
+  width: auto;
+  height: 30px;
+  padding:0%;
+  margin: 0%;
+  object-fit: contain;
+}
+.gLogo:hover {
+  box-shadow: #88a2d2;
+
+}
+.container {
+  /* messing with the images in the google.images folder */
+  width: 100%; 
+  min-height: 100vh;
+  padding: 5%;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12%;
+  flex-direction: column;
+}
+.container img {
+  object-fit: contain;
+  height: 100px;
+} /* this messed up my search inputs*/
+
+.gLogo img{ /*containts the logo image */
+  object-fit: contain;
+  height: 100px;
+  display: flex;
+  align-items: center;
+}
+.searchbar {
+  padding-bottom: 40px;
+  padding-top: none;
+}
+.search__input {
+  width: 100%;
+  max-width: 560px;
+  background: rgba(171, 165, 165, 0.2);
+  display: flex;
+  align-items: center;
+  height: 30px;
+  border-radius: 60px;
+  padding: 10px 20px;
+  backdrop-filter: blur(4px) saturate(180%);
+  margin: 0 auto; 
+  margin-top: 40px;
+}
+form.search__input {
+  width: 100%;
+  max-width: 700px;
+  background: rgba(240, 235, 235, 0.2);
+  display: flex;
+  align-items: center;
+  border-radius: 60px;
+  padding: 10px 20px;
+  backdrop-filter: blur(4px) saturate(180%);
+}
+form img {
+   height: 30px;
+  padding:0%;
+  margin: 0%;
+  object-fit: contain;
+}
+/* learning to align my images with so many classes is tough \(- 0-)/ /*/
+
+/* now I am inside the block of "search__input" i am accessing the element "input" */
+.search__input input {
+  background: transparent;
+  flex: 1;
+  border: 0;
+  outline: none;
+  padding: 24px 20px;
+  font-size: 20px;
+  color: #c0b3b3;
+}
+/* "::"psuedo after action  */
+::placeholder {
+  color: #aaaaae;
+}
+.search__input button img{
+  width: 25px;
+  align-content: center;
+}
+.search__input span button img {
+  width: 25px
+}
+.search__input button {
+  border: 0;
+  /* below controls the edges and this radius makes it a cirle */
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  background: #b5b6b8;
+  /* changes the style of the mouse(cursor)  */
+  cursor: pointer;
+}
+.search__input span button {
+  border: 0;
+  /* below controls the edges and this radius makes it a cirle */
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  background: #b5b6b8;
+  /* changes the style of the mouse(cursor)  */
+  cursor: pointer;
+}
+.BttmMainNav {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  padding-bottom: 0px;
+  margin-right: 20px;
+  align-items: center;
+  min-width: 13vw;
+}
+
+.bttmLeftNav ul {
+ list-style: none;
+  padding:0%;
+  margin: 0%;
+  overflow: hidden;
+}
+.bttmLeftNav li {
+  float: left;
+}
+.bttmLeftNav a:hover {
+  text-decoration: underline;
+}
+.bttmLeftNav a {
+  padding: 15px;
+  margin-right: 20px;
+  color: rgba(0, 0, 0, 0.87);
+  padding: 15px;
+  text-decoration: inherit;
+}
+.bttmRightNav ul {
+ list-style: none;
+  padding:0%;
+  margin: 0%;
+  overflow: hidden;
+  align-items: right; 
+}
+.bttmRightNav li {
+  float: right;
+  padding-bottom: 20px;
+}
+.bttmRightNav a {
+  margin-right: 20px;
+  color: rgba(0, 0, 0, 0.87);
+  padding: 15px;
+  text-decoration: inherit;
+  padding: 15px;
+}
+.bttmRightNav a:hover {
+  text-decoration: underline;
+}
